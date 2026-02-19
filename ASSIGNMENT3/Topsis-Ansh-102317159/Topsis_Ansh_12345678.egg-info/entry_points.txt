@@ -1,0 +1,2 @@
+[console_scripts]
+topsis = topsis_ansh_12345678.topsis:main
